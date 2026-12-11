@@ -27,8 +27,6 @@
 ---
 title: "Live DNA editor"
 lang: en
-header-includes:
-  '<meta property="og:title" content="Live DNA Editor" />'
 ---
 
 # Live DNA Editor
