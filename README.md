@@ -31,7 +31,6 @@ lang:
   en
 header-includes:
   - '<meta property="og:title" content="Live DNA Editor" />'
-  - '<meta property="og:description" content="The Live DNA editor source code repository." />'
   - '<meta property="og:url" content="https://github.com/themartiancompany/live-dna-editor" />'
 ---
 
