@@ -24,11 +24,6 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
----
-title: "Live DNA editor"
-lang: en
----
-
 # Live DNA Editor
 
 A live DNA editor is a software like VIM you use together with a set of hardware device
