@@ -31,7 +31,7 @@ header-includes:
   - '<meta property="og:title" content="Live DNA Editor" />'
   - '<meta property="og:description" content="The Live DNA editor source code repository." />'
   - '<meta property="og:url" content="https://github.com/themartiancompany/live-dna-editor" />'
-  - '<style>:root { color-scheme: light dark; } body { font-family system-ui sans-serif; max-width: 70ch margin: 2rem auto; padding 0 1rem; } pre, code { background: #8882 padding: .2em .4em; border-radius 4px; }</style>'
+  - '<style> :root { color-scheme: light dark; } body { font-family system-ui sans-serif; max-width: 70ch margin: 2rem auto; padding 0 1rem; } pre, code { background: #8882 padding: .2em .4em; border-radius 4px; } </style>'
 ---
 
 # Live DNA Editor
