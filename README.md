@@ -25,10 +25,8 @@
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
 ---
-title:
-  "Live DNA editor"
-lang:
-  en
+title: "Live DNA editor"
+lang: en
 header-includes:
   '<meta property="og:title" content="Live DNA Editor" />'
 ---
